@@ -1,0 +1,12 @@
+node_modules
+dist
+.venv
+__pycache__
+.pytest_cache
+.env
+.DS_Store
+*.log
+
+# Real recordings and traces of people: keep them out of Git unless everyone in them agreed
+lab/data/
+lab/models/

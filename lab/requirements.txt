@@ -1,0 +1,12 @@
+# Needed for the tests (Phase 3)
+numpy
+pytest
+
+# Needed for real clips (Phase 2). Python 3.9 to 3.14 works with MediaPipe.
+# opencv-python
+# mediapipe
+
+# Handy for exploring
+# matplotlib
+# jupyter
+# scipy
